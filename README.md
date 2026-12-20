@@ -42,6 +42,9 @@ The [W.Pro engineering showcase](https://github.com/wmadridi/W.Pro) brings toget
 | Multilingual Learning App | EdTech, daily learning and multilingual UX |
 | Coifmoi | Appointment and service marketplace concept |
 | AI Analytics | API integration and analytical agents |
+| [AI Incident Triage](https://github.com/wmadridi/W.Pro/tree/main/projects/ai-infrastructure) | Synthetic ML for incident routing |
+| [AI Runbook Assistant](https://github.com/wmadridi/W.Pro/tree/main/projects/ai-infrastructure) | Runbook retrieval and optional local LLM |
+| [LLM Infrastructure Monitor](https://github.com/wmadridi/W.Pro/tree/main/projects/ai-infrastructure) | Local model availability and latency |
 
 Private project repositories and client information are intentionally not published here.
 
